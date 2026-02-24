@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        @theme {
+            --breakpoint-sm: 20rem;
+            --breakpoint-xl: 90rem;
+            --breakpoint-3xl: 120rem;
+        }
+
+         @font-face {
+                font-family: "Canicule";
+                src: url("./canicule-font-family/CaniculeDisplayv0.1-Light.Trial_.otf") format("opentype");
+                font-weight: 300; /* Light weight */
+                font-style: normal;
+                font-display: swap;
+  }
+
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class=" w-full flex flex-col items-center justify-center bg-[#F2ECDD]">
+    <div class="bg-[#F2ECDD] w-full max-w-[1440px] mt-[20px] flex flex-col items-center justify-center xl:w-[1440px] xl:flex-none xl:items-start xl:mt-[0px]">
+        <h1 class="font-['Canicule'] text-xl sm:text-2xl md:text-3xl font-light mb-[15px] text-[20px] xl:text-[64px] xl:ml-[60px] xl:mt-[72px]">An effective marketing toolkit</h1>
+        <h1 class="font-['Canicule'] text-xl sm:text-2l md:text-3xl font-light text-[20px] xl:text-[64px] xl:ml-[450px] xl:mt-[16px]">for creators and businesses.</h1>
+
+        <div class="mt-[50px] mb-[50px] w-full w-max-[512px] grid grid-cols-1 gap-[20px] md:grid-cols-2 xl:grid-cols-4 justify-items-center xl:w-[1320px] xl:h-[512px] xl:mx-[60px] xl:mt-[96px] xl:mb-[81px] xl:gap-[24px] xl:items-end">
+
+            <div class="flex flex-col w-full max-w-[312px] h-[512px] gap-[277px] bg-[#F2B2D7] rounded-[12px] px-[16px] py-[32px]">
+                <div><img src="./eye.png" alt=""></div>
+                <div class="h-[107px] w-[280px]">
+                    <p class="text-[16px] font-normal">01.</p>
+                    <p class="text-[32px] font-medium">Paid-to-View Content</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col h-[512px] gap-[277px] max-w-[312px] w-full bg-[#B2A1FB] rounded-[12px] px-[16px] py-[32px] md:gap-[213px] md:h-[448px]">
+                <div>
+                    <img src="./profile-tick.png" alt="">
+                </div>
+                <div>
+                    <p class="text-[16px] font-normal">02.</p>
+                    <p class="text-[32px] font-medium">Influencer Marketplace</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col w-full max-w-[312px] h-[512px] gap-[277px]  bg-[#FEC736] rounded-[12px] px-[16px] py-[32px] md:h-[400px] md:gap-[165px]">
+                <div>
+                     <img src="./whatsapp.png" alt="">
+                </div>
+                <div>
+                    <p class="text-[16px] font-normal">03.</p>
+                    <p class="text-[32px] font-medium">WhatApp TV Directories</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col w-full max-w-[312px] h-[512px] gap-[277px]  bg-[#C9CF25] rounded-[12px] px-[16px] py-[32px] md:h-[448px] md:gap-[213px]">
+                <div>
+                    <img src="./3dcube.png" alt="">
+                </div>
+                <div>
+                    <p class="text-[16px] font-normal">04.</p>
+                    <p class="text-[32px] font-medium">Digital <br> Stores</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
